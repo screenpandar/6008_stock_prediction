@@ -1,6 +1,11 @@
 """Project experiment entry point / 项目统一实验入口。"""
 import sys
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "test":

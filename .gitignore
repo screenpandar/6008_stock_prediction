@@ -1,7 +1,6 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.env
 .venv/
 artifacts/
 /private/
@@ -14,3 +13,5 @@ __MACOSX/
 # Original teammate delivery folders; integrated code lives in src/ and configs/.
 /lstm/
 /gru/
+config.bat
+node_modules
